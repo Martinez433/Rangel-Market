@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Distrifrutas Rangel Market</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="imagenes/Logo 3D .png" alt="Logo de Distrifrutas Rangel Market">
+
+      <div class="marca-texto">
+        <h1>Distrifrutas Rangel Market</h1>
+        <p>Bienvenido. Frutas al por mayor y al detal.</p>
+      </div>
+    </div>
+
+    <a
+      id="acceso-carrito"
+      class="acceso-carrito"
+      href="#carrito"
+      aria-label="Ver carrito: 0 productos"
+    >
+      <svg class="icono-carrito" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 3h2l2.4 11.4a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"></path>
+        <circle cx="10" cy="20" r="1"></circle>
+        <circle cx="18" cy="20" r="1"></circle>
+      </svg>
+      <span class="texto-acceso-carrito">Carrito</span>
+      <span id="contador-carrito" class="contador-carrito" aria-hidden="true">0</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="catalogo" id="catalogo">
+      <div class="catalogo-encabezado">
+        <div>
+          <h2>Frutas disponibles</h2>
+          <p>Selecciona las frutas que deseas agregar al carrito.</p>
+        </div>
+
+        <input
+          type="search"
+          placeholder="Buscar frutas..."
+          id="buscador"
+          aria-label="Buscar frutas"
+        >
+      </div>
+
+      <h2 class="titulo-carrito" id="carrito">Tu carrito</h2>
+
+      <div class="resumen-carrito" aria-live="polite">
+        <div>
+          <span>Productos en el carrito</span>
+          <strong id="cantidad-carrito">0</strong>
+        </div>
+        <div>
+          <span>Total estimado</span>
+          <strong id="total-carrito">$0</strong>
+        </div>
+      </div>
+
+      <ul id="detalle-carrito" class="detalle-carrito" aria-live="polite">
+        <li>Tu carrito está vacío.</li>
+      </ul>
+
+      <article class="producto">
+        <h3>Manzana roja</h3>
+        <img src="imagenes/Manzana roja2.png" alt="Manzana roja">
+        <p class="precio">3,000</p>
+        <button type="button">Agregar al carrito</button>
+      </article>
+
+      <article class="producto">
+        <h3>Manzana verde</h3>
+        <img src="imagenes/Manzana verde.png" alt="Manzana verde">
+        <p class="precio">3,000</p>
+        <button type="button">Agregar al carrito</button>
+      </article>
+
+      <article class="producto">
+        <h3>Manzana criolla</h3>
+        <img src="imagenes/Manzana criolla2.png" alt="Manzana criolla">
+        <p class="precio">2,000</p>
+        <button type="button">Agregar al carrito</button>
+      </article>
+
+      <article class="producto">
+        <h3>Durazno</h3>
+        <img src="imagenes/Durazno2.png" alt="Durazno">
+        <p class="precio">2,000</p>
+        <button type="button">Agregar al carrito</button>
+      </article>
+
+      <article class="producto">
+        <h3>Pera</h3>
+        <img src="imagenes/Pera verde2.png" alt="Pera verde">
+        <p class="precio">2,500</p>
+        <button type="button">Agregar al carrito</button>
+      </article>
+    </section>
+
+    <section class="seccion-pedido" id="pedido">
+      <h2>Solicitar un pedido</h2>
+      <p>Escríbenos qué frutas deseas ordenar y la cantidad que necesitas.</p>
+
+      <form id="formulario-pedido">
+        <label for="nombre">Tu nombre:</label>
+        <input id="nombre" name="nombre" type="text" required>
+
+        <label for="detalle-pedido">Frutas y cantidades:</label>
+        <textarea
+          id="detalle-pedido"
+          name="detalle-pedido"
+          rows="4"
+          required
+        ></textarea>
+
+        <label for="telefono">Tu teléfono (opcional):</label>
+        <input id="telefono" name="telefono" type="tel">
+
+        <button type="submit">Preparar pedido</button>
+      </form>
+
+      <pre id="mensaje-pedido" aria-live="polite"></pre>
+      <p class="nota">
+        El pedido se prepara en esta página, pero todavía no se envía a la empresa.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
