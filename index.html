@@ -35,11 +35,47 @@
   </header>
 
   <main>
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero-contenido">
+        <span class="hero-etiqueta">Frutas frescas · Mayor y detal</span>
+        <h2 id="hero-titulo">El sabor fresco que tu día merece.</h2>
+        <p>
+          Encuentra tus frutas favoritas para el hogar o tu negocio. Elige,
+          arma tu carrito y prepara tu pedido fácilmente.
+        </p>
+        <a class="boton-hero" href="#catalogo">
+          Explorar frutas
+          <span aria-hidden="true">→</span>
+        </a>
+        <div class="hero-detalles">
+          <span>Al mayor y al detalle</span>
+          <span>Arma tu carrito</span>
+          <span>Pedido fácil</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-sol"></div>
+        <img
+          class="hero-fruta hero-fruta-principal"
+          src="imagenes/Manzana roja2.png"
+          alt=""
+        >
+        <img
+          class="hero-fruta hero-fruta-secundaria"
+          src="imagenes/Pera verde2.png"
+          alt=""
+        >
+        <span class="hero-sello">Frutas para<br><strong>compartir</strong></span>
+      </div>
+    </section>
+
     <section class="catalogo" id="catalogo">
       <div class="catalogo-encabezado">
         <div>
-          <h2>Frutas disponibles</h2>
-          <p>Selecciona las frutas que deseas agregar al carrito.</p>
+          <span class="catalogo-etiqueta">Directo a tu mesa</span>
+          <h2>Encuentra tus favoritas</h2>
+          <p>Explora el catálogo y agrega tus frutas al carrito.</p>
         </div>
 
         <input
@@ -131,6 +167,10 @@
       </p>
     </section>
   </main>
+
+  <footer class="pie-pagina">
+    <p>Distrifrutas Rangel Market · Frutas al mayor y al detal</p>
+  </footer>
 
   <script src="script.js"></script>
 </body>
